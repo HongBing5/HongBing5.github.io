@@ -1,7 +1,7 @@
+https://hongbing5.github.io/about/index.html
 https://hongbing5.github.io/2026/12/09/BatteryMonitor-%E4%BB%BB%E5%8A%A1%E6%A0%8F%E6%98%BE%E7%A4%BA%E6%97%A0%E7%BA%BF%E8%AE%BE%E5%A4%87%E7%94%B5%E9%87%8F/
 https://hongbing5.github.io/masonry/index.html
 https://hongbing5.github.io/2023/05/04/Wget%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8/
-https://hongbing5.github.io/about/index.html
 https://hongbing5.github.io/2023/03/28/%E6%9F%A5%E7%9C%8BWifi%E5%AF%86%E7%A0%81/
 https://hongbing5.github.io/2023/03/17/Hexo%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E4%B9%8B%E4%BF%AE%E6%94%B9%E4%B8%BB%E9%A2%98/
 https://hongbing5.github.io/2023/03/15/hello-world/
