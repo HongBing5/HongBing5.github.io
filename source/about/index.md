@@ -10,19 +10,20 @@ excerpt: "2017 年毕业于内蒙古工业大学..."
 
 {% notel blue 基本信息 %}
 👶🏻 姓名：HongBing
-🎂 年龄：30
+🎂 年龄：31
 🐧 联系 QQ：193992656
 🧰 职业：web 前端学习
 {% endnotel %}
 
 {% notel yellow 技能点 %}
-👨🏻‍💻 前端开发 (自学两年半，已忘差不多了)
-📸 视频剪辑 (PR AE 剪影，已忘差不多了)
-🔧 3D 建模 (Auto CAD)
+👨🏻‍💻 前端开发 (自学两年半)
+📸 视频剪辑 (PR AE 剪映)
+🔧 3D 建模 (AutoCAD Fusion360)
+🖨️ 3D 打印 (拓竹 A1 A2L X2D)
 {% endnotel %}
 
 {% notel purple 兴趣爱好 %}
-🏂 滑雪 🎮 LoL 🍨 冰淇淋 🐔ikun 🏓 乒乓球
+🏂 滑雪 🎮 炉石 🍨 冰淇淋 🐔ikun 🏓 乒乓球 
 {% endnotel %}
 
 ![Hexo_default](/images/hongbing.jpg)
