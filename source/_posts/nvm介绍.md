@@ -4,7 +4,7 @@ excerpt: node版本管理工具的简介使用
 date: 2023-06-17 16:53:46
 tags: [笔记]
 category: [编程]
-banner: "https://w.wallhaven.cc/full/0j/wallhaven-0j5w15.jpg"
+banner: "https://s.panlai.com/zb_users/upload/2026/07/bizhihui_com_202607251784992494566597.jpg"
 ---
 
 ## nvm 介紹

@@ -4,7 +4,7 @@ excerpt: 查看已连接过WiFi密码，再也不用担心忘记密码了
 date: 2023-03-28 21:10:13
 tags: 技巧
 category: 编程
-thumbnail: "https://w.wallhaven.cc/full/zy/wallhaven-zy8q6w.jpg"
+thumbnail: "https://s.panlai.com/zb_users/upload/2025/12/bizhihui_com_202512171765959788464845.jpg"
 ---
 
 # WIFI 密码查看

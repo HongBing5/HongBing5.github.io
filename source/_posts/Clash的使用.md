@@ -4,7 +4,7 @@ date: 2023-03-23 21:42:09
 tags: [技巧,网络]
 category: '软件'
 excerpt: "世界那么多，我想去看看"
-banner: "https://w.wallhaven.cc/full/nz/wallhaven-nzxq5v.jpg"
+banner: "https://s.panlai.com/zb_users/upload/2026/08/bizhihui_com_202608191787150429750413.jpg"
 ---
 
 ## 旅行

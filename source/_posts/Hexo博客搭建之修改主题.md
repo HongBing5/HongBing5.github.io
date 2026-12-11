@@ -4,7 +4,7 @@ date: 2023-03-17 20:16:29
 tags: [笔记, 技巧]
 excerpt: "博客主题的样式修改"
 category: 编程
-banner: "https://w.wallhaven.cc/full/yx/wallhaven-yx52xd.jpg"
+banner: "https://s.panlai.com/zb_users/upload/2026/01/bizhihui_com_202601141768399481120749.jpg"
 ---
 
 ## 修改博客主题

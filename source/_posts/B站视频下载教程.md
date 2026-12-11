@@ -4,7 +4,7 @@ date: 2023-03-20 14:44:52
 tags: '技巧'
 category: 插件
 excerpt: "使用简单有效的插件，来下载B站视频"
-banner: "https://w.wallhaven.cc/full/kw/wallhaven-kwqkx7.jpg"
+banner: "https://s.panlai.com/zb_users/upload/2026/01/bizhihui_com_202601031767433652269803.jpg"
 ---
 
 # **B站视频下载教程**

@@ -4,7 +4,7 @@ excerpt: Telegram的下载和使用
 date: 2023-03-30 17:41:06
 tags: 笔记
 category: 软件
-banner: 'https://w.wallhaven.cc/full/3z/wallhaven-3z7ded.jpg'
+banner: 'https://s.panlai.com/zb_users/upload/2026/07/bizhihui_com_202607181784353836338828.jpg'
 ---
 
 ## **🚀官方首页**：https://telegram.org/

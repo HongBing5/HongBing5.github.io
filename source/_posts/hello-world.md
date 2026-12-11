@@ -4,7 +4,7 @@ date: 2023-03-15 14:00:02
 tags: [笔记, 技巧]
 category: 编程
 excerpt: "搭建属于自己的个人博客"
-banner: "https://w.wallhaven.cc/full/x6/wallhaven-x6zzql.jpg"
+banner: "https://s.panlai.com/zb_users/upload/2026/01/bizhihui_com_202601141768399481120749.jpg"
 ---
 
 快速、简洁且高效的博客框架: [Hexo ](https://hexo.io/zh-cn/) 的基本使用，在这之前首先你需要有 [Git](https://git-scm.com/) 没有的话可以点击链接自行下载

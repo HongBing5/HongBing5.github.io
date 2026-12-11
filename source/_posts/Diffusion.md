@@ -4,7 +4,7 @@ date: 2023-03-24 08:48:38
 tags: '笔记'
 category: 'AI绘画'
 excerpt: "开源软件AI绘图的基本使用和笔记"
-banner: "https://w.wallhaven.cc/full/9d/wallhaven-9dzko8.png"
+banner: "https://s.panlai.com/zb_users/upload/2026/01/bizhihui_com_202601291769698920894116.jpg"
 ---
 
 ## AI 绘图的基本使用
