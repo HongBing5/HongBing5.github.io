@@ -4,10 +4,10 @@
 
 # Site
 title: HB
-subtitle: "个人笔记"
-description: "个人笔记收藏记录分享等"
-keywords: HB,个人博客,编程笔记,软件推荐,随笔,灵感
-author: Hong Bing
+subtitle: "写代码，也做手作"
+description: "前端工程师 HongBing 的个人博客，记录代码笔记、3D 建模与打印、AI 工具实践和日常灵感。"
+keywords: 前端开发,前端工程师,3D打印,3D建模,AI工具,Hexo,编程笔记,软件推荐,随笔
+author: HongBing
 language: zh-CN
 timezone: ""
 

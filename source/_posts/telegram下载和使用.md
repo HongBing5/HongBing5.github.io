@@ -2,8 +2,8 @@
 title: Telegram（TG/电报）
 excerpt: Telegram的下载和使用
 date: 2023-03-30 17:41:06
-tags: 笔记
-category: 软件
+tags: [工具推荐, 网络]
+category: 工具
 banner: 'https://s.panlai.com/zb_users/upload/2026/07/bizhihui_com_202607181784353836338828.jpg'
 ---
 

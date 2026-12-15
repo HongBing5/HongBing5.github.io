@@ -2,7 +2,8 @@
 title: Wget的基本使用
 excerpt: Wget的基本使用（Windows）
 date: 2023-05-04 15:35:24
-tags: [笔记]
+tags: [命令行, 下载]
+category: 编程
 banner:
 ---
 

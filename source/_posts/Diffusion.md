@@ -1,8 +1,8 @@
 ---
 title: Stable Diffusion
 date: 2023-03-24 08:48:38
-tags: '笔记'
-category: 'AI绘画'
+tags: [AI, 工具推荐]
+category: 工具
 excerpt: "开源软件AI绘图的基本使用和笔记"
 banner: "https://s.panlai.com/zb_users/upload/2026/01/bizhihui_com_202601291769698920894116.jpg"
 ---

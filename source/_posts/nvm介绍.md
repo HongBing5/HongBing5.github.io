@@ -2,8 +2,8 @@
 title: nvm介绍
 excerpt: node版本管理工具的简介使用
 date: 2023-06-17 16:53:46
-tags: [笔记]
-category: [编程]
+tags: [Node.js, 效率]
+category: 编程
 banner: "https://s.panlai.com/zb_users/upload/2026/07/bizhihui_com_202607251784992494566597.jpg"
 ---
 

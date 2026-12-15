@@ -9,7 +9,7 @@
 # BASIC INFORMATION >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
 info:
   title: HB's blog # Site title
-  author: Hong Bing # Author name
+  author: HongBing # Author name
   url: https://hongbing5.github.io # Site url
 # BASIC INFORMATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
@@ -30,16 +30,6 @@ colors:
   # Secondary color (beta)
   secondary: "#A31F34"
 # COLORS <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
-
-# OPEN GRAPH >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
-open_graph:
-  # WHETHER TO ENABLE OPEN GRAPH
-  enable: true
-  # Open Graph image
-  image: /images/hb-avatar.jpg
-  # Open Graph description
-  description: HB 的个人博客，记录编程笔记、好软件推荐与日常灵感随笔。
-# OPEN GRAPH <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 # SITE CUSTOMIZATION >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
 global:
@@ -75,8 +65,10 @@ global:
     post_pv: true # post page view
   # Whether to enable PJAX
   pjax: true
-  open_graph: 
+  open_graph:
     enable: true
+    image: /images/hb-avatar.jpg
+    description: 前端工程师 HongBing 的博客，记录代码笔记、3D 建模与打印、AI 工具实践和日常灵感。
   # Google Analytics
   google_analytics:
     enable: false # Whether to enable Google Analytics

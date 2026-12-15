@@ -1,8 +1,8 @@
 ---
 title: 个人博客搭建
 date: 2023-03-15 14:00:02
-tags: [笔记, 技巧]
-category: 编程
+tags: [Hexo, 建站]
+category: 建站
 excerpt: "搭建属于自己的个人博客"
 banner: "https://s.panlai.com/zb_users/upload/2026/01/bizhihui_com_202601141768399481120749.jpg"
 ---

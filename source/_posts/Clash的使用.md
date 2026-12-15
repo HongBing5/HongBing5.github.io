@@ -1,8 +1,8 @@
 ---
 title: 旅行世界
 date: 2023-03-23 21:42:09
-tags: [技巧,网络]
-category: '软件'
+tags: [网络, 生活]
+category: 生活
 excerpt: "世界那么多，我想去看看"
 banner: "https://s.panlai.com/zb_users/upload/2026/08/bizhihui_com_202608191787150429750413.jpg"
 ---

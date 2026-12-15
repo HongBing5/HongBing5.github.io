@@ -1,8 +1,8 @@
 ---
 title: B站视频下载教程
 date: 2023-03-20 14:44:52
-tags: '技巧'
-category: 插件
+tags: [下载, 浏览器]
+category: 工具
 excerpt: "使用简单有效的插件，来下载B站视频"
 banner: "https://s.panlai.com/zb_users/upload/2026/01/bizhihui_com_202601031767433652269803.jpg"
 ---

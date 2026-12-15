@@ -2,7 +2,7 @@
 title: BatteryMonitor：在 Windows 任务栏直接看无线设备电量
 excerpt: 一个免费开源的小工具，把鼠标、耳机、键盘、手柄的剩余电量显示在任务栏右下角。本文记录中文维护版的安装、品牌配色与常见问题。
 date: 2026-12-09 10:10:00
-tags: [工具, Windows, 效率]
+tags: [Windows, 开源, 效率]
 category: 工具
 banner: "https://images.pexels.com/photos/38040017/pexels-photo-38040017.jpeg"
 ---
