@@ -58,8 +58,9 @@ global:
   scroll_progress:
     bar: true # progress bar
     percentage: true # percentage
-  # Website counter (powered by https://busuanzi.ibruce.info/)
-  busuanzi_counter:
+  # Website counter (powered by vercount, a stable busuanzi alternative)
+  website_counter:
+    url: https://cn.vercount.one/js # counter API URL (no need to change)
     enable: true # enable website counter or not
     site_pv: true # site page view
     site_uv: true # site unique visitor
@@ -290,13 +291,9 @@ comment:
   # Whether to enable comment
   enable: true
   # Comment system
-  system: twikoo # waline, gitalk, twikoo
+  system: twikoo # 评论系统：twikoo / gitalk / giscus 等
   # System configuration
   config:
-    # Waline comment system. See https://waline.js.org/
-    waline:
-      serverUrl: https://waline123-6arbfjoe6-17716575530.vercel.app/ #https://example.example.com # Waline server URL. e.g. https://example.example.com
-      lang: zh-CN # Waline language. e.g. zh-CN, en-US. See https://waline.js.org/guide/client/i18n.html
     # Twikoo comment system. See https://twikoo.js.org/
     twikoo:
       version: 2.0.20 # Twikoo version, must match the backend version
@@ -342,9 +339,7 @@ inject:
   head:
     - <meta name="google-site-verification" content="eKl1MpwiG39udSf7zAWcdwfpQQy0oVlPqyEv0syh6E8" /> # Google Search Console 验证
   # Inject custom footer html code
-  footer:
-    - <script src='https://api.vvhan.com/api/script/snow'></script> #小韩的下雪代码
-    - <script src="https://api.vvhan.com/api/script/bolang"></script> #小韩的底部透明波浪
+  footer: # 已移除失效的小韩特效 API（vvhan.com 下雪/波浪），避免报错
 # INJECT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 # PLUGINS >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
