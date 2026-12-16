@@ -3,7 +3,7 @@ title: PDF 批量加水印
 excerpt: 给几十份资料加版权水印，不用上传文件、不用装环境，双击就能批量搞定 ✨
 date: 2026-12-16 10:30:00
 categories: 工具
-tags: [开源, 效率, 工具推荐]
+tags: [效率, 工具推荐]
 banner: "https://images.pexels.com/photos/39584/censorship-limitations-freedom-of-expression-restricted-39584.jpeg"
 ---
 
