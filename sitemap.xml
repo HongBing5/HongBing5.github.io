@@ -240,13 +240,6 @@
   </url>
   
   <url>
-    <loc>https://hongbing5.github.io/tags/AI/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://hongbing5.github.io/tags/Hexo/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -255,6 +248,13 @@
   
   <url>
     <loc>https://hongbing5.github.io/tags/%E5%BB%BA%E7%AB%99/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://hongbing5.github.io/tags/AI/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

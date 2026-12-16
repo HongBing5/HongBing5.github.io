@@ -130,11 +130,6 @@
     
             
                 
-                    <link rel="stylesheet" href="https://unpkg.com/@waline/client@v2/dist/waline.css"/>
-                
-    
-            
-                
                     <meta name="google-site-verification" content="eKl1MpwiG39udSf7zAWcdwfpQQy0oVlPqyEv0syh6E8" />
                 
     
@@ -660,52 +655,46 @@
 
         
             
-    <div id="waline"></div>
-    <script type="module" data-swup-reload-script>
-      import { init } from '/js/libs/waline.js';
+    <div class="twikoo-container">
+        <script data-swup-reload-script
+                src='https://cdnjs.cloudflare.com/ajax/libs/twikoo/2.0.20/twikoo.all.min.js'
+        ></script>
+        <div id="twikoo-comment"></div>
+        <script data-swup-reload-script>
+            (function() {
+                const startPath = location.pathname;
+                const startTime = Date.now();
+                const retryDelay = 200;
+                const retryLimit = 5000;
 
-      (function() {
-        const startPath = location.pathname;
-        const startTime = Date.now();
-        const retryDelay = 200;
-        const retryLimit = 5000;
+                const runTwikoo = () => {
+                    if (location.pathname !== startPath) {
+                        return;
+                    }
 
-        const runWaline = () => {
-          if (location.pathname !== startPath) {
-            return;
-          }
+                    const container = document.getElementById('twikoo-comment');
+                    if (!container || typeof twikoo === 'undefined') {
+                        if (Date.now() - startTime < retryLimit) {
+                            setTimeout(runTwikoo, retryDelay);
+                        }
+                        return;
+                    }
 
-          const container = document.getElementById('waline');
-          if (!container) {
-            if (Date.now() - startTime < retryLimit) {
-              setTimeout(runWaline, retryDelay);
-            }
-            return;
-          }
+                    container.innerHTML = '';
+                    twikoo.init({
+                        el: '#twikoo-comment',
+                        envId: 'https://hongbing-twikoo.netlify.app/.netlify/functions/twikoo',
+                        path: location.pathname,
+                    });
+                };
 
-          if (window.redefineWalineInstance?.destroy) {
-            window.redefineWalineInstance.destroy();
-          }
-
-          container.innerHTML = '';
-          window.redefineWalineInstance = init({
-            el: '#waline',
-            serverURL: 'https://waline123-6arbfjoe6-17716575530.vercel.app/',
-            path: location.pathname,
-            dark: 'body[class~="dark-mode"]',
-            reaction: false,
-            requiredMeta: ['nick', 'mail'],
-            emoji: [],
-                      lang: 'zh-CN',
-          });
-        };
-
-        runWaline();
-      })();
-    </script>
+                runTwikoo();
+            })();
+        </script>
+    </div>
 
 
-
+        
         
     
 </div>
