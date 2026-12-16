@@ -290,7 +290,7 @@ comment:
   # Whether to enable comment
   enable: true
   # Comment system
-  system: waline # waline, gitalk, twikoo
+  system: twikoo # waline, gitalk, twikoo
   # System configuration
   config:
     # Waline comment system. See https://waline.js.org/
@@ -299,9 +299,9 @@ comment:
       lang: zh-CN # Waline language. e.g. zh-CN, en-US. See https://waline.js.org/guide/client/i18n.html
     # Twikoo comment system. See https://twikoo.js.org/
     twikoo:
-      version: 1.6.10 # Twikoo version, do not modify if you dont know what it is
-      server_url: # Twikoo server URL. e.g. https://example.example.com
-      region: # Twikoo region. can be empty
+      version: 2.0.20 # Twikoo version, must match the backend version
+      server_url: https://hongbing-twikoo.netlify.app/.netlify/functions/twikoo # Twikoo server URL. e.g. https://example.example.com
+      region: # Twikoo region. can be empty (leave empty for Netlify)
     # Giscus comment system. See https://giscus.app/
     giscus:
       repo: # Github repository name e.g. EvanNotFound/hexo-theme-redefine
@@ -340,7 +340,6 @@ inject:
   enable: true
   # Inject custom head html code
   head:
-    - <link rel="stylesheet" href="https://unpkg.com/@waline/client@v2/dist/waline.css"/>
     - <meta name="google-site-verification" content="eKl1MpwiG39udSf7zAWcdwfpQQy0oVlPqyEv0syh6E8" /> # Google Search Console 验证
   # Inject custom footer html code
   footer:
