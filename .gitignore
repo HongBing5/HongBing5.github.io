@@ -8,3 +8,4 @@ public/
 _multiconfig.yml
 coverage/
 backup_vue_notes/
+.workbuddy/
