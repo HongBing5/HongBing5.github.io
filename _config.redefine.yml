@@ -11,17 +11,18 @@ info:
   title: HB's blog # Site title
   subtitle: 写代码，也做手作
   author: HongBing # Author name
+  greeting: 你好呀，我是 HongBing，写代码，也做手作。欢迎逛逛，希望这里的记录对你有帮助。 # 侧栏作者卡片问候语
   url: https://hongbing5.github.io # Site url
 # BASIC INFORMATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 # IMAGE CONFIGURATION >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
 defaults:
   # Favicon
-  favicon: https://avatars.githubusercontent.com/u/95336455?v=4 # avatar of the author
+  favicon: /images/hb-avatar.png # avatar of the author
   # Site logo 主页前面的那个logo
   logo:
   # Site avatar
-  avatar: /images/hb-avatar.jpg
+  avatar: /images/hb-avatar.png
   # IMAGE CONFIGURATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 # COLORS >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
@@ -69,7 +70,7 @@ global:
   pjax: true
   open_graph:
     enable: true
-    image: /images/hb-avatar.jpg
+    image: /images/hb-avatar.png
     description: 前端工程师 HongBing 的博客，记录代码笔记、3D 建模与打印、AI 工具实践和日常灵感。
   # Google Analytics
   google_analytics:
@@ -96,8 +97,8 @@ home_banner:
   style: fixed # static or fixed # 背景下拉模糊
   # Home banner image
   image:
-    light: /images/bg_light.svg # light mode (矢量风景插画，清晰且加载快)
-    dark: /images/bg_dark.svg # dark mode (同构图夜景版)
+    light: /images/bg_light.webp # light mode (长曝光海边栈桥)
+    dark: /images/bg_dark.webp # dark mode (同构图夜景版)
   # Home banner title
   title: Proverbs
   # Home banner subtitle
@@ -171,11 +172,12 @@ navbar:
     # Archives:
     #   path: /archives
     #   icon: fa-regular fa-timeline-arrow # can be empty
-    About:
-      icon: fa-regular fa-user
-      submenus:
-        站长: /about
-        Friends: /links
+    友链:
+      path: /links
+      icon: fa-solid fa-link # can be empty
+    关于博主:
+      path: /about
+      icon: fa-regular fa-user # can be empty
   # ...... # you can add more
   # Navbar search (local search). Requires hexo-generator-searchdb (npm i hexo-generator-searchdb). See https://github.com/theme-next/hexo-generator-searchdb
   search:
@@ -340,6 +342,8 @@ inject:
     - <meta name="google-site-verification" content="eKl1MpwiG39udSf7zAWcdwfpQQy0oVlPqyEv0syh6E8" /> # Google Search Console 验证
     # 首屏背景：保留滚动模糊；仅优化昼夜切换——底图(light)静态不动，夜景图(dark)单张淡入淡出；撤掉容器 scale 放大消除切换顿挫
     - <style>.home-banner-background{transition:none!important;transform:none!important}.home-banner-background img{display:block!important;position:absolute!important;inset:0;width:100%;height:100%}.home-banner-background img.dark\:hidden{opacity:1;z-index:0}.home-banner-background img.hidden{opacity:0;z-index:1;transition:opacity .6s ease!important;will-change:opacity;backface-visibility:hidden}html.dark .home-banner-background img.hidden{opacity:1}</style>
+    # UI 优化：导航栏 / 作者卡片 / 搜索弹窗 / 右下角工具（对齐 iyutong.cn 视觉风格）
+    - <style>.navbar-container{background:rgba(255,255,255,.94)!important;border-bottom:1px solid rgba(15,23,42,.06);box-shadow:0 1px 8px rgba(15,23,42,.03)}html.dark .navbar-container{background:rgba(20,24,33,.94)!important;border-bottom-color:rgba(255,255,255,.08)}.navbar-container .navbar-content,.navbar-container .navbar-content.has-home-banner{max-width:1280px!important;padding:0 24px;display:flex!important;align-items:center;justify-content:space-between;gap:20px;min-height:60px}.navbar-container .navbar-content .left{display:flex;align-items:center;gap:10px;flex:0 0 auto}.navbar-container .navbar-content .left .nav-avatar{display:flex;align-items:center}.navbar-container .navbar-content .left .nav-avatar img{width:32px;height:32px;border-radius:50%;object-fit:cover;display:block}.navbar-container .navbar-content .left .logo-title{display:flex;align-items:center;transform:none}.navbar-container .navbar-content .left .logo-title,.navbar-container .navbar-content .left .logo-title h1{font-size:1.02rem;font-weight:700;letter-spacing:.01em;color:#1e293b;line-height:1.2;margin:0;transform:none}html.dark .navbar-container .navbar-content .left .logo-title,html.dark .navbar-container .navbar-content .left .logo-title h1{color:#f1f5f9}.navbar-container .navbar-content .right{display:flex;align-items:center;flex:1 1 auto;min-width:0;gap:16px}.navbar-container .desktop{flex:1 1 auto;min-width:0;display:flex;justify-content:center}.navbar-container .desktop .navbar-list{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}.navbar-container .desktop .navbar-list .navbar-item a{display:inline-flex;align-items:center;gap:6px;color:#334155;font-size:.9rem;font-weight:500;padding:6px 0;position:relative;transition:color .2s}.navbar-container .desktop .navbar-list .navbar-item a>i{display:none}.navbar-container .desktop .navbar-list .navbar-item a .fa-chevron-down{display:inline-block;font-size:.7rem}.navbar-container .desktop .navbar-list .navbar-item a.active,.navbar-container .desktop .navbar-list .navbar-item a:hover{color:#2b6cb0}.navbar-container .desktop .navbar-list .navbar-item a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;width:100%;height:2px;transform:none;background:#2b6cb0;border-radius:2px;opacity:0;transition:opacity .2s}.navbar-container .desktop .navbar-list .navbar-item a.active::after{opacity:1}.navbar-container .nav-actions{display:flex;align-items:center;gap:10px;flex:0 0 auto}.navbar-container .nav-search{display:flex;align-items:center;gap:8px;height:34px;padding:0 10px 0 12px;box-sizing:border-box;border-radius:10px;background:rgba(15,23,42,.045);border:1px solid rgba(15,23,42,.05);font-size:.84rem;color:#64748b;cursor:pointer;transition:background .2s,border-color .2s}.navbar-container .nav-search:hover{background:rgba(15,23,42,.08);border-color:rgba(15,23,42,.1)}.navbar-container .nav-search i{font-size:.85rem;color:#64748b}.navbar-container .nav-search .nav-search-text{white-space:nowrap}.navbar-container .nav-search .nav-search-kbd{font-family:inherit;font-size:.72rem;padding:1px 6px;border-radius:5px;background:rgba(255,255,255,.85);color:#94a3b8;border:1px solid rgba(15,23,42,.06)}.navbar-container .nav-theme-toggle{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;cursor:pointer;color:#475569;font-size:1.05rem;flex-shrink:0;transition:background .2s,color .2s}.navbar-container .nav-theme-toggle:hover{background:rgba(15,23,42,.06);color:#2b6cb0}html.dark .navbar-container .desktop .navbar-list .navbar-item a{color:#cbd5e1}html.dark .navbar-container .desktop .navbar-list .navbar-item a.active,html.dark .navbar-container .desktop .navbar-list .navbar-item a:hover,html.dark .navbar-container .nav-theme-toggle:hover{color:#93c5fd}html.dark .navbar-container .desktop .navbar-list .navbar-item a::after{background:#93c5fd}html.dark .navbar-container .nav-search{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.1);color:#cbd5e1}html.dark .navbar-container .nav-search i{color:#94a3b8}html.dark .navbar-container .nav-search .nav-search-kbd{background:rgba(255,255,255,.1);color:#cbd5e1;border-color:rgba(255,255,255,.12)}html.dark .navbar-container .nav-theme-toggle{color:#cbd5e1}.home-sidebar-container .sidebar-content{display:grid;grid-template-columns:72px 1fr;column-gap:14px;align-items:center;padding:18px 16px;border-radius:16px}.home-sidebar-container .sidebar-content .avatar{grid-column:1;grid-row:1;display:flex;justify-content:flex-start}.home-sidebar-container .sidebar-content .avatar img{width:68px;height:68px;border-radius:50%;box-shadow:none}.home-sidebar-container .sidebar-content .author{grid-column:2;grid-row:1;margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:5px}.home-sidebar-container .sidebar-content .author .name{text-align:left;font-size:1.05rem;line-height:1.3;word-break:break-word}.home-sidebar-container .sidebar-content .author .label{align-self:flex-start;font-size:.72rem;font-weight:600;color:#2b6cb0;background:#e8f0ff;border-radius:6px;padding:2px 8px}html.dark .home-sidebar-container .sidebar-content .author .label{color:#93c5fd;background:rgba(147,197,253,.16)}.home-sidebar-container .sidebar-content .sidebar-greeting{grid-column:1/-1;grid-row:2;margin:12px 0;font-size:.88rem;line-height:1.7;color:var(--third-text-color);text-align:left}.home-sidebar-container .sidebar-content .statistics{grid-column:1/-1;grid-row:3;margin:0;padding-top:12px;border-top:1px solid var(--border-color)}.home-sidebar-container .sidebar-content .statistics .item .number{font-size:1.25rem}.search-pop-overlay .search-popup{border-radius:16px!important;height:auto!important;max-height:82vh;width:70%;max-width:780px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.2)}.search-pop-overlay .search-popup .search-header{background:var(--background-color)!important;border-radius:0!important;border-bottom:1px solid var(--border-color);padding:16px 20px!important;align-items:center;gap:6px}.search-pop-overlay .search-popup .search-header .search-input-field-pre{color:#2b6cb0!important;font-size:1.2rem!important;padding:0!important}.search-pop-overlay .search-popup .search-header .search-input{font-size:1.05rem}.search-pop-overlay .search-popup .search-header .popup-btn-close{width:32px;height:32px;border-radius:50%;background:var(--second-background-color);justify-content:center;padding:0;color:var(--third-text-color)}#search-result{display:block!important;height:auto!important;max-height:calc(82vh - 130px);padding:20px 28px}.search-pop-overlay .search-recent-title{font-size:.85rem;font-weight:600;color:var(--third-text-color);margin-bottom:10px}.search-pop-overlay .search-recent-list{list-style:none;margin:0;padding:0}.search-pop-overlay .search-recent-list li{border:none;margin:0;padding:0}.search-pop-overlay .search-recent-list li a{display:flex;align-items:center;gap:12px;padding:12px 4px;color:var(--second-text-color);text-decoration:none;border-bottom:1px solid var(--border-color)}.search-pop-overlay .search-recent-list li:last-child a{border-bottom:none}.search-pop-overlay .search-recent-list li a:hover{color:#2b6cb0;background:var(--second-background-color);padding-left:10px}.search-pop-overlay .search-recent-list li a .fa-file-lines{color:var(--third-text-color)}.search-pop-overlay .search-recent-list li a .recent-title{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.search-pop-overlay .search-recent-list li a .fa-arrow-right{color:var(--third-text-color);font-size:.9rem}.search-pop-overlay .search-footer{display:flex;justify-content:flex-end;gap:16px;align-items:center;padding:10px 24px;border-top:1px solid var(--border-color);font-size:.78rem;color:var(--third-text-color)}.search-pop-overlay .search-footer kbd{font-family:inherit;font-size:.72rem;padding:1px 6px;margin-right:3px;border:1px solid var(--border-color);border-radius:4px;background:var(--second-background-color)}#search-result .search-result-list li{border-bottom:none;padding:0;margin:0}#search-result .search-result-list li>a.search-result-title{display:flex;align-items:center;padding:12px 4px 12px 22px;border-bottom:1px solid var(--border-color);font-weight:500;color:var(--second-text-color)}#search-result .search-result-list li>a.search-result-title::after{display:none}#search-result .search-result-list .search-result{font-size:.85rem;color:var(--third-text-color);line-height:1.6;padding-left:22px}</style>
   # Inject custom footer html code
   footer: # 已移除失效的小韩特效 API（vvhan.com 下雪/波浪），避免报错
 # INJECT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end

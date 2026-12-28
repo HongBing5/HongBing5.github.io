@@ -29,7 +29,7 @@ BatteryMonitor 把鼠标、耳机、键盘、手柄的电量百分比直接放�
 
 打开 Releases 页面（[https://github.com/HongBing5/battery-monitor/releases/latest](https://github.com/HongBing5/battery-monitor/releases/latest)），下载最新的安装包 ⬇️
 
-- 🪟 **安装版**：`BatteryMonitor-HB-Setup-1.0.9-hb5.exe`，双击运行，一路下一步即可，**不需要管理员权限**。
+- 🪟 **安装版**：`BatteryMonitor-HB-Setup-1.0.9-hb8.exe`，双击运行，一路下一步即可，**不需要管理员权限**。
 - 📦 **便携版**：`BatteryMonitor-HB-1.0.9-hb5-portable.zip`，解压后运行 `WirelessBattery.exe`。
 
 > ⚠️ 已经装过旧版本的话，直接覆盖安装即可，设置不会丢，不需要先卸载。首次运行时若出现 SmartScreen 提示，点「仍要运行」即可。
