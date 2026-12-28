@@ -4,6 +4,7 @@ let cachedPath = null;
 let isXml = true;
 let didInit = false;
 let warnedMissing = false;
+let recentHtml = "";
 
 const resolveSearchPath = () => {
   const configPath = config.path;
@@ -296,6 +297,7 @@ const renderSearchResult = (searchInputDom) => {
 
   if (keywords.length === 1 && keywords[0] === "") {
     resultContent.innerHTML =
+      recentHtml ||
       '<div id="no-result"><i class="fa-solid fa-magnifying-glass fa-5x"></i></div>';
   } else if (resultItems.length === 0) {
     resultContent.innerHTML =
@@ -394,6 +396,13 @@ export const initLocalSearchPage = () => {
       warnedMissing = true;
     }
     return;
+  }
+
+  if (!recentHtml) {
+    const recentDom = document.getElementById("search-result");
+    if (recentDom) {
+      recentHtml = recentDom.innerHTML;
+    }
   }
 
   closePopup();
